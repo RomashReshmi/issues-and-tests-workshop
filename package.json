@@ -1,10 +1,12 @@
 {
   "name": "val",
   "version": "1.0.0",
-  "description": "��#\u0000 \u0000i\u0000s\u0000s\u0000u\u0000e\u0000s\u0000-\u0000a\u0000n\u0000d\u0000-\u0000t\u0000e\u0000s\u0000t\u0000s\u0000-\u0000w\u0000o\u0000r\u0000k\u0000s\u0000h\u0000o\u0000p\u0000\r\u0000 \u0000",
+  "description": "issues-and-tests-workshop",
   "main": "index.js",
+  "type": "commonjs",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "http-server src",
+    "test": "testcafe chrome tests"
   },
   "repository": {
     "type": "git",
@@ -13,13 +15,12 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
   "bugs": {
     "url": "https://github.com/RomashReshmi/issues-and-tests-workshop/issues"
   },
   "homepage": "https://github.com/RomashReshmi/issues-and-tests-workshop#readme",
   "devDependencies": {
-    "http-server": "^14.1.1"
+    "http-server": "^14.1.1",
+    "testcafe": "^3.7.4"
   }
 }
-
